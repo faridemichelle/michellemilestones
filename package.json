@@ -1,0 +1,16 @@
+{
+  "name": "michellemilestones",
+  "version": "1.0.0",
+  "description": "A beautiful, personal milestone tracker with a dreamy aesthetic featuring a cat on a rooftop background. This project celebrates tiny wins, big dreams, and the journey of personal growth.",
+  "main": "index.js",
+  "scripts": {
+  "dev": "serve -l tcp://127.0.0.1:3000 ."
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.3"
+  }
+}

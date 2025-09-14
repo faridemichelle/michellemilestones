@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+/* Apply dreamy background and general font */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  color: #f0e7e1;
+  background: url('dreamycatrooftop.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+
+/* Header styles */
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  margin: 60px 0 0 0;
+  color: #ffcbcb;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 2rem;
+  margin-top: 0.5rem;
+  color: #e4dada;
+  font-style: italic;
+}
+
+/* Section containers */
+.milestone-section {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 600;
+    max-width: 700px;
+  background-color: rgba(91, 10, 114, 0.465);
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.milestone-section h2 {
+  font-size: 1.6rem;
+  color: #ffcfdf;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 0.8rem;
+}
+
+.milestone-section ul {
+  margin-top: 1.2rem;
+}
+
+/* Bullet point styling */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+li {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  position: relative;
+  padding-left: 2rem;
+  color: #fff7f2;
+}
+
+/* Emoji bullets as markers */
+li::before {
+  content: '🌸';
+  position: absolute;
+  left: 0rem;
+  top: 0;
+}
